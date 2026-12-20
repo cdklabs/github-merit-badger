@@ -2147,7 +2147,7 @@ fast-glob@^3.3.3:
     merge2 "^1.3.0"
     micromatch "^4.0.8"
 
-fast-json-patch@^3.1.3:
+fast-json-patch@^3.1.4:
   version "3.2.0"
   resolved "https://registry.yarnpkg.com/fast-json-patch/-/fast-json-patch-3.2.0.tgz#b4106d0dc9c2eb94f247443741af9a5fba6219d6"
   integrity sha512-JQ78E0/weVAUtOee0I+slR2iSdCVy6X88YHHYe5iBQB/QBD61mjYa9DZ0JZexBPoBrf0saegEDmvb26me4FksQ==
@@ -3324,9 +3324,9 @@ mimic-fn@^2.1.0:
   integrity sha512-OqbOk5oEQeAZ8WXWydlu9HJjz9WVdEIvamMCcXmuqUYjTknH/sqsWvhQ3vgwKFRR1HpjvNBKQ37nbJgYzGqGcg==
 
 minimatch@^11.0.1:
-  version "11.0.18"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.18.tgz#1cb55c25e3d73f05f03852b4b582eeca54679033"
-  integrity sha512-sL8R+gWZvASkF/qbV/71se5RXpyx5SkNvOZbJUVQX5fHHVnuMKJ5nm3l+pAyr+nlaYuKdRJLikWQDD4w324DvA==
+  version "11.0.19"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.19.tgz#6b3ea411288e14e0485f7eed50ac8356f0b1cc40"
+  integrity sha512-k74Kq8GIMPEh/ygepGxIYNv/AMT1lf98ckFRB9HnSAkGdEjyXih2Y+kb/jGLU8myZtadZa2ldDunKROH4rEn6Q==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.8"
     brace-expansion "^5.0.12"
@@ -3630,10 +3630,10 @@ projen-github-action-typescript@^0.0.514:
   resolved "https://registry.yarnpkg.com/projen-github-action-typescript/-/projen-github-action-typescript-0.0.514.tgz#c0286a383aac7fc2a9bb0b8260252b79e70be3a2"
   integrity sha512-7DcemXYrvkRSYY+iXgQCHdWXxLbfmTDlpGyxciM0WrOStZ4ymDkTnjkz66SyuGZU/E7EMxMy2b4SruYls5svZg==
 
-projen@^0.105.40:
-  version "0.105.40"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.40.tgz#a7a7119b9f6acb39c7c8e2e56222de990b5d805b"
-  integrity sha512-A8Mr/xiizjzUIPaFHdIKRBMBCesKI4Enl1uhvDk1/k4j4caDEJJxMEag5wta+nEkz+cjtMdN9w175E6Wd5m7cg==
+projen@^0.105.41:
+  version "0.105.41"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.41.tgz#b552e1c9f1b8351d034d97937ee709dd9a924273"
+  integrity sha512-eN4Fc1h40y8nhTDSRR+Mi3A8wWGn0dI3nQ2KIqOxGc3Gvy5zcqj8PxGQNH4xW5ikmlts7XmRH6ElJwFMB76+BQ==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
@@ -3643,7 +3643,7 @@ projen@^0.105.40:
     conventional-changelog-config-spec "^2.1.0"
     dax "^0.50.2"
     fast-glob "^3.3.3"
-    fast-json-patch "^3.1.3"
+    fast-json-patch "^3.1.4"
     ini "^2.0.0"
     parse-conflict-json "^4.0.0"
     properties-file "^5.0.8"
