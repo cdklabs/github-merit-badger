@@ -3630,10 +3630,10 @@ projen-github-action-typescript@^0.0.514:
   resolved "https://registry.yarnpkg.com/projen-github-action-typescript/-/projen-github-action-typescript-0.0.514.tgz#c0286a383aac7fc2a9bb0b8260252b79e70be3a2"
   integrity sha512-7DcemXYrvkRSYY+iXgQCHdWXxLbfmTDlpGyxciM0WrOStZ4ymDkTnjkz66SyuGZU/E7EMxMy2b4SruYls5svZg==
 
-projen@^0.105.44:
-  version "0.105.44"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.44.tgz#7b48254b03f808327bce25d601747176c8584b7b"
-  integrity sha512-ttK5mbABrq4j5IYPg6I+8lBGUS8fNdmpAw+/xQL2+Jf4XS3hhvXr45Y5xBSm3YZG/zyh8e9c4Lqo9crwKMsNIg==
+projen@^0.105.45:
+  version "0.105.45"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.45.tgz#bfe7691d8a1f6cf86e16f96dd6dec1349abe77bf"
+  integrity sha512-q1S9yK3XrJM2+XIp4UuJ0DdCICCH9jNoRA2CJsB5leYeJB+fcOcHTr1DTIZeDnba/jDjCficQFsm2nHAQDV4gQ==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
@@ -4290,9 +4290,9 @@ unrs-resolver@^1.6.2:
     "@unrs/resolver-binding-win32-x64-msvc" "1.13.0"
 
 update-browserslist-db@^1.4.0:
-  version "1.4.0"
-  resolved "https://registry.yarnpkg.com/update-browserslist-db/-/update-browserslist-db-1.4.0.tgz#2b03b1089585b595fd2c38a9c021c0e40a441633"
-  integrity sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==
+  version "1.4.1"
+  resolved "https://registry.yarnpkg.com/update-browserslist-db/-/update-browserslist-db-1.4.1.tgz#fb0e77f353490b26c1b7ed7166bf3a8caffc27eb"
+  integrity sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==
   dependencies:
     escalade "^3.2.0"
     picocolors "^1.1.1"
