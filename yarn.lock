@@ -1798,9 +1798,9 @@ dunder-proto@^1.0.0, dunder-proto@^1.0.1:
     gopd "^1.2.0"
 
 electron-to-chromium@^1.5.513:
-  version "1.5.515"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.515.tgz#a8f02079137e1e184f92d3d38edfe495ce67a48c"
-  integrity sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==
+  version "1.5.517"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.517.tgz#07baf337dccb7122cd03bd8a2b880550b5b6038c"
+  integrity sha512-xLabu7/GolFWpERFLb/RNIVTAsOEmMfWHcCwFnv0I5yqs9O5FMpMxrmSiceqan+qmqLP9JxM9BLVB0TCzVGAqw==
 
 emittery@^0.10.2:
   version "0.10.2"
@@ -3638,10 +3638,10 @@ projen-github-action-typescript@^0.0.514:
   resolved "https://registry.yarnpkg.com/projen-github-action-typescript/-/projen-github-action-typescript-0.0.514.tgz#c0286a383aac7fc2a9bb0b8260252b79e70be3a2"
   integrity sha512-7DcemXYrvkRSYY+iXgQCHdWXxLbfmTDlpGyxciM0WrOStZ4ymDkTnjkz66SyuGZU/E7EMxMy2b4SruYls5svZg==
 
-projen@^0.105.49:
-  version "0.105.49"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.49.tgz#7bd523f3cad0405016cba8a343b1f206dbbdfe36"
-  integrity sha512-v/gcQGSxia6kOiCqw5wDXzMM2g7q6LQWvqIitcXViFoxnI0sOqveoOwB6CBX7J45UgBfGq5Mf1GDt5Y20C98Sg==
+projen@^0.105.50:
+  version "0.105.50"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.50.tgz#775d52762f2bab953bfa6b8d3c210c3196594512"
+  integrity sha512-stgclZBtBCEP/HMYQDecyvkyZGUBiM/MKXJmTTktT7tidjn0d/Tk+oktGg4Fmk7BWqIjIKIdk5Lz7Bam3Q/vmQ==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
